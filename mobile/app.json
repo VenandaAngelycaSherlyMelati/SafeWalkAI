@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SafeWalk AI",
+    "slug": "safewalk-ai",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeWalk AI needs your location to track your journey for safety",
+        "NSMicrophoneUsageDescription": "SafeWalk AI uses microphone to detect emergency keywords",
+        "UIRequiredDeviceCapabilities": [
+          "gps"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECORD_AUDIO",
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow SafeWalk AI to access your location."
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+# FastAPI & Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.6.0
+pydantic-settings==2.1.0
+
+# Azure SDK Services
+azure-storage-blob==12.19.0
+azure-cosmos==4.5.0
+azure-identity==1.14.0
+azure-cognitiveservices-speech==1.36.0
+azure-ai-vision-image-analysis==1.2.0
+azure-openai==1.10.0
+azure-maps-search==1.0.0b1
+azure-communication-sms==1.0.0
+azure-communication-identity==1.3.0
+azure-communication-phonecalls==1.0.0
+azure-notification-hubs==2.2.1
+
+# Authentication & Security
+PyJWT==2.8.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+cryptography==41.0.7
+
+# Data Processing & Validation
+numpy==1.24.3
+scipy==1.12.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# Async & Concurrency
+aiohttp==3.9.1
+websockets==12.0
+
+# Database
+sqlalchemy==2.0.25
+pyodbc==5.1.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.0
+httpx==0.25.2
+
+# Development
+black==24.1.1
+flake8==7.0.0
+mypy==1.8.0
+pre-commit==3.6.0
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Audio Processing (optional)
+librosa==0.10.0
+soundfile==0.12.1
+
+# Picovoice (on-device keyword detection)
+pvporcupine==3.0.1
+pvrecorder==1.2.1
